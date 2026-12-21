@@ -43,7 +43,7 @@ How to Run
 
 ## 📸 Output
 
-![Project Output](output.png)
+![Project Output](outpu.png)
 
 Author
 
