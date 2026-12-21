@@ -41,7 +41,7 @@ How to Run
 4. Run the compiled program.
 5. Enter your course choice and marks.
 
-## Output
+## 📸 Output
 
 ![Project Output](output.png)
 
