@@ -62,12 +62,12 @@ int main()
 
          else if (admission == 1)
          {
-            printf("THE ADMISSION APPEAL HAS BEEN REJECTED \n");
+            printf("ADMISSION CANCELLED BY STUDENT\n");
          }
 
          else
          {
-            printf("NOT ELIGIBLE FOR THE ADMISSION\n");
+            printf("INVALID OPTION SELECTED\n");
          }
       }
       else
@@ -102,13 +102,13 @@ int main()
 
          else if (admission == 1)
          {
-            printf("THE ADMISSION APPEAL HAS BEEN REJECTED \n");
+            printf("ADMISSION CANCELLED BY STUDENT \n");
             printf("____________________________________________\n");
          }
 
          else
          {
-            printf("NOT ELIGIBLE FOR THE ADMISSION\n");
+            printf("INVALID OPTION SELECTED\n");
             printf("____________________________________________\n");
          }
       }
@@ -145,12 +145,12 @@ int main()
 
          else if (admission == 1)
          {
-            printf("THE ADMISSION APPEAL HAS BEEN REJECTED \n");
+            printf("ADMISSION CANCELLED BY STUDENT \n");
          }
 
          else
          {
-            printf("NOT ELIGIBLE FOR THE ADMISSION\n");
+            printf("INVALID OPTION SELECTED\n");
             printf("__________________________________\n");
          }
       }
@@ -187,13 +187,13 @@ int main()
 
          else if (admission == 1)
          {
-            printf("THE ADMISSION APPEAL HAS BEEN REJECTED \n");
+            printf("ADMISSION CANCELLED BY STUDENT\n");
             printf("__________________________________\n");
          }
 
          else
          {
-            printf("NOT ELIGIBLE FOR ADMISSION\n");
+            printf("INVALID OPTION SELECTED\n");
          }
       }
 
